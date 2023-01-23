@@ -35,7 +35,7 @@ Secondly, it is up you to run e2e tests with your CI depending on the branch. Bu
 the
 folder/module structure.
 
-![Folder structure of International Service](../assets/folder-structure.png)
+![image](https://user-images.githubusercontent.com/9823085/214073291-43fd39cb-1e49-44f1-aad3-c9e12c7e3d26.png)
 
 As you can see, unit tests, e2e tests, and integration tests are seperated from each other. So, you can run them
 separately.
